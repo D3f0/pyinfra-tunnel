@@ -1,0 +1,8 @@
+export TARGET_HOST="target-host"
+export SOCKS_PORT="1080"
+export SSH_HOST="ssh-target"
+export PING_HOST="ping-target"
+export CHECK_INTERVAL="5m"
+export SSH_USER="tunnel-user"
+# Any systemd service that restores the underlying tunnel.
+export TUNNEL_SERVICE="your-tunnel.service"
